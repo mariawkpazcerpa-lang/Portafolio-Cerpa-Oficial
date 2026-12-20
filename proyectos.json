@@ -8,16 +8,28 @@
         "repositorio": "https://github.com/mariawkpazcerpa-lang/Aprec-Estudio-Juridico",
         "descripcion": "Diseño y desarrollo de una plataforma web multipágina para un estudio jurídico. Implementa una interfaz sobria y responsiva utilizando Bootstrap y Sass, combinada con una arquitectura que conecta formularios de consulta directamente a una base de datos en tiempo real mediante Supabase (PostgreSQL). Incluye la configuración de políticas de seguridad a nivel de filas (RLS) para garantizar la total protección y confidencialidad de los datos de los clientes."
     },
-     {
-        "id": 1,
-        "nombre": "Cafetería Morning ~ Interfaz Dinámica",
-        "categoria": "Frontend",
-        "imagen": "img/portfolio/Cafeteria Morning Js.png",
-        "skills":[ "HTML5", "CSS3", "JavaScript", "Media Queries", "Lógica de Carrito de Compras", "Git", "GitHub Pages"],
-        "pagina": "https://mariawkpazcerpa-lang.github.io/Cafeteria-morning-Final-Version/productos.html",
-        "repositorio": "https://github.com/mariawkpazcerpa-lang/Cafeteria-morning-Final-Version",
-        "descripcion": "Sitio web para cafetería con catálogo de productos y carrito de compras desarrollado con HTML, CSS y JavaScript. Implementa manipulación del DOM, almacenamiento y actualización dinámica de productos, diseño adaptable y una interfaz enfocada en la experiencia del usuario."
-    },
+{
+    "id": 1,
+    "nombre": "Oniric ~ E-Commerce de Moda",
+    "categoria": "Fullstack/ App Web",
+    "imagen": "https://ibb.co/Tf6F7XR",
+    "skills": [
+        "React 19",
+        "Vite",
+        "JavaScript (ES6+)",
+        "React Router",
+        "Context API",
+        "Firebase Authentication",
+        "Cloud Firestore",
+        "React Bootstrap",
+        "CSS3",
+        "Git",
+        "Netlify"
+    ],
+    "pagina": "https://oniric-ropa-whismical.netlify.app/",
+    "repositorio": "https://github.com/mariawkpazcerpa-lang/React-Cerpa",
+    "descripcion": "Plataforma de comercio electrónico desarrollada con React y Vite para una tienda de moda contemporánea. Implementa catálogo con búsqueda y filtros en tiempo real, carrito con gestión global mediante Context API, autenticación y panel administrativo protegido con rutas privadas y CRUD completo en Cloud Firestore."
+}
      {
         "id": 2,
         "nombre": "Inventario de Supermercado",
@@ -48,8 +60,18 @@
         "repositorio": "https://github.com/mariawkpazcerpa-lang/Cafeteria-morning",
         "descripcion": "Diseñé y desarrollé un sitio web ficticio de cafetería con HTML y CSS, incluyendo menús desplegables, galerías de productos, testimonios interactivos y formularios funcionales integrados con Formspree."
     },
-    {   
+{
         "id": 5,
+        "nombre": "Cafetería Morning ~ Interfaz Dinámica",
+        "categoria": "Frontend",
+        "imagen": "img/portfolio/Cafeteria Morning Js.png",
+        "skills":[ "HTML5", "CSS3", "JavaScript", "Media Queries", "Lógica de Carrito de Compras", "Git", "GitHub Pages"],
+        "pagina": "https://mariawkpazcerpa-lang.github.io/Cafeteria-morning-Final-Version/productos.html",
+        "repositorio": "https://github.com/mariawkpazcerpa-lang/Cafeteria-morning-Final-Version",
+        "descripcion": "Sitio web para cafetería con catálogo de productos y carrito de compras desarrollado con HTML, CSS y JavaScript. Implementa manipulación del DOM, almacenamiento y actualización dinámica de productos, diseño adaptable y una interfaz enfocada en la experiencia del usuario."
+    },
+    {   
+        "id": 6,
         "nombre": "Portfolio Cerpa ~ HTML & CSS",
         "categoria": "Frontend",
         "imagen": "img/portfolio/Primer portfolio.png",
