@@ -29,7 +29,7 @@
     "pagina": "https://oniric-ropa-whismical.netlify.app/",
     "repositorio": "https://github.com/mariawkpazcerpa-lang/React-Cerpa",
     "descripcion": "Plataforma de comercio electrónico desarrollada con React y Vite para una tienda de moda contemporánea. Implementa catálogo con búsqueda y filtros en tiempo real, carrito con gestión global mediante Context API, autenticación y panel administrativo protegido con rutas privadas y CRUD completo en Cloud Firestore."
-}
+},
      {
         "id": 2,
         "nombre": "Inventario de Supermercado",
